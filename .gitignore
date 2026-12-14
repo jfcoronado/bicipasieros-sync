@@ -1,0 +1,10 @@
+local.settings.json
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+activities_debug.csv

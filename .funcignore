@@ -1,0 +1,14 @@
+.git/
+.github/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.csv
+local.settings.json
+.env*
+test*.py
+manual_full_refresh.py
+run_local.py
+manage_webhook_subscription.py
